@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pth
+*.bin
+
+# Model weights
+model/
+
+# Dataset
+data/*.json
+data/*.csv
+
+# Scripts
+setup.sh
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+venv/
