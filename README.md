@@ -62,8 +62,7 @@ At generation time, `DietPredictor` builds the structured prompt, runs `model.ge
 ### Clone and Install
 
 ```bash
-git clone https://github.com/silverflare08/platewise.git
-cd platewise
+git clone https://github.com/silverflare08/PlateWise--AI-Meal-Planner.git
 pip install -r requirements.txt
 ```
 
